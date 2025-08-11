@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f0ece9;
+
+    }
+    /* Navbar */
+    .navbar {
+      background-color: #817c79;
+    }
+    .navbar .nav-link {
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    .navbar .nav-link:hover {
+      color: #ffdd57;
+    }
+   
+    .intro-section {
+      padding: 60px 0;
+    }
+    .intro-section img {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid white;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    }
+    .intro-section h2 {
+      font-weight: 800;
+    }
+    .intro-section p {
+      font-size: 18px;
+      color: #555;
+    }
+  
+    .card {
+      border: none;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    .matn{
+font-size: 37px;
+font-weight: bold;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.matncha{
+  font-size: 28px;
+  font-weight: bolder;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+      .footer {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 30px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 80px;
+    }
+
+    .footer-column {
+      flex: 1;
+      min-width: 150px;
+    }
+
+    .footer-column img {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+    }
+
+    .footer-column h3 {
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: #000000;
+      font-size: 18px;
+    }
+
+    .contact-phone {
+      font-size: 35px;
+      font-weight: 700;
+      margin: 15px 0;
+      display: block;
+      font-family: 'Times New Roman', Times, serif;
+      color: rgb(0, 0, 0);
+    }
+
+
+    .footer-divider {
+      width: 100%;
+      height: 2px;
+      background: #000000;
+      margin: 20px 0;
+    }
+
+
+
+
+    .app-badges {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      width: 100%;
+      font-weight: bold;
+      color: rgb(0, 0, 0);
+    }
+    .footer-column h3{
+      color: rgb(0, 0, 0);
+    }
+    h1{
+      font-size: 42px;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+    td{
+      color: black;
+      font-size: 20px;
+      text-align: center;
+    }
+    table{
+      background-color: rgb(231, 226, 224);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand text-white fw-bold" href="#">My Portfolio</a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#aboutme" >About me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills" >Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+         
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Intro Section -->
+  <section class="intro-section container text-center text-md-start" id="aboutme">
+    <div class="row align-items-center">
+      <div class="col-md-5 mb-4" data-aos="fade-right">
+        <img src="./photo_2025-06-23_20-20-18.jpg" alt="Profile Photo">
+      </div>
+      <div class="col-md-7" data-aos="fade-left">
+        <h1 class="text-center">About Me</h1>
+        <h2>Hello, my name is Front-End Developer</h2>
+        <p>I am a Front-End developer in Uzbekistan. I create websites and designs to help people.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cards Section -->
+  <section class="container py-5" id="projects">
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="zoom-in">
+        <div class="card">
+         <a href="https://mscat201.github.io/Loyiha2/"><img src="./Screenshot 2025-08-10 234511.png" class="card-img-top" alt="..."></a> 
+          <div class="card-body">
+            <h5 class="card-title">Glow Up cosmetic's project</h5>
+   
+         
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200" id="projects">
+        <div class="card">
+         <a href="https://mscat201.github.io/First-project/"><img src="./Screenshot 2025-08-10 234208.png" class="card-img-top" alt="..."></a> 
+          <div class="card-body">
+            <h5 class="card-title">Safia Bakery's project</h5>
+  
+          
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400" id="projects">
+        <div class="card">
+         <a href=""><img src="./Screenshot 2025-08-10 234811.png" class="card-img-top" alt="..."></a> 
+          <div class="card-body">
+            <h5 class="card-title">Portfolio's project</h5>
+    
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+  <section>  
+    <div class="container">
+    <div class="skills">
+      <h1 class="text-center">My Skills</h1>
+    
+      <table class="table table-striped text-center fw-bold " border="1">
+      
+   <tr>
+    <td>HTML</td>
+    <td>CSS</td>
+    <td>JavaScript</td>
+   </tr>
+   <tr>
+    <td>Design models</td>
+    <td>Create website</td>
+    <td>Create complex projects</td>
+   </tr>
+
+      </table>
+    </div>
+  </div>
+  </section>
+  <br>
+  <h2 class="text-center matn" id="contact">Contact</h2>
+  <br>
+  <h4 class="text-center matncha" id="contact">+998 88 695 7300</h4>
+     <div class="bolimcha-7">
+      <footer class="footer">
+
+        <div class="footer-column">
+
+          <ul class="footer-img">
+            <img class="rounded-full w-100 h-100" src="./1.png" alt="">
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>About Portfolio</h3>
+          <ul class="footer-links">
+            <li><a href="#">Aboutme</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Skills</a></li>
+            <li><a href="#">Contact</a></li>
+         
+       
+          </ul>
+        </div>
+
+
+        <div class="footer-column">
+          <h3>Datas</h3>
+          <ul class="footer-links">
+            <li><a href="#">Aboutme</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Skills</a></li>
+          
+          
+          </ul>
+        </div>
+
+
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <span class="contact-phone">88 695 73 00</span>
+          <img width="16" height="16" src="./facebook.png" alt="">
+          <img width="16" height="16" src="./telegram.png" alt="">
+          <img width="16" height="16" src="./instagram.png" alt="">
+
+        </div>
+
+
+        <div class="footer-divider"></div>
+
+
+        <div class="app-badges">
+          <span>Google Play</span>
+          <span>App Store</span>
+        </div>
+      </footer>
+    </div>
+    <p>2025 My portfolio. Barcha haq-huquqlar ximoyalangan</p>
+</body>
+</html>
